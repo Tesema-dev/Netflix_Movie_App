@@ -1,11 +1,12 @@
 .slideshow {
+  width: 100%;
   color: white;
-  padding: 24px 0;
+  padding: 16px 0;
 }
 
 .slideshow h2 {
-  margin: 0 0 16px;
-  font-size: 24px;
+  margin: 0 0 12px;
+  font-size: clamp(1.125rem, 2.2vw, 1.5rem);
 }
 
 .row {
@@ -22,12 +23,25 @@
 /* Make wrapper stable */
 .Row {
   position: relative;
+  width: 100%;
 }
 
 /* Swiper container */
 .Row :global(.swiper) {
-  height: 265px;
-  padding: 0 50px; 
+  width: 100%;
+  padding: 12px 40px;
+}
+
+@media (max-width: 768px) {
+  .Row :global(.swiper) {
+    padding: 8px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Row :global(.swiper) {
+    padding: 8px 12px;
+  }
 }
 
 /* Slides */

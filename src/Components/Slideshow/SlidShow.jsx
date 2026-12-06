@@ -14,10 +14,10 @@ function SlidShow({ title, movies }) {
           modules={[Navigation]}
           navigation
           spaceBetween={10}
-          slidesPerView={5.8}
+          slidesPerView={1.4}
           breakpoints={{
-            320: { slidesPerView: 1.4, spaceBetween: 8 },
-            640: { slidesPerView: 3, spaceBetween: 10 },
+            480: { slidesPerView: 2.2, spaceBetween: 8 },
+            640: { slidesPerView: 3.2, spaceBetween: 10 },
             1024: { slidesPerView: 5.8, spaceBetween: 10 },
           }}
         >
