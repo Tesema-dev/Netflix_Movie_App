@@ -2,7 +2,7 @@
 
 Check out the live version of my Netflix Clone here:
 
-🔗 **[View Live Demo]( https://tesema-dev.github.io/Netflix_Movie_App/)**
+🔗 **[View Live Demo](https://tesema-dev.github.io/Netflix_Movie_App/)**
 
 ### 🛠️ Built With
 - React.js
